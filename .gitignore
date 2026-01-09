@@ -1,0 +1,9 @@
+﻿# OS
+Thumbs.db
+.DS_Store
+# Editor
+.vscode/
+# Logs
+npm-debug.log*
+# Build
+/dist/
